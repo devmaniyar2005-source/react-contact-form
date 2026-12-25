@@ -72,11 +72,11 @@ function App() {
                             <div className="field-row">
                                 <div className="field">
                                     <label htmlFor="name">Your name <span>*</span></label>
-                                    <input autoComplete="name" id="name" name="name" placeholder="Jane Smith" required />
+                                    <input autoComplete="name" id="name" name="name" placeholder="name" required />
                                 </div>
                                 <div className="field">
                                     <label htmlFor="email">Email address <span>*</span></label>
-                                    <input autoComplete="email" id="email" name="email" placeholder="jane@company.com" required type="email" />
+                                    <input autoComplete="email" id="email" name="email" placeholder="name@company.com" required type="email" />
                                 </div>
                             </div>
 
